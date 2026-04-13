@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+   
+  body {
+    background  :url(./assets/bg-persona.jpg) no-repeat top center;
+    font-family: 'Inter', sans-serif; /* Usando a fonte que você importou */
+
+    min-height: 100vh;
+
+    background-size: cover;
+    background-attachment: fixed;
+  }
+   
+  #container {
+    width: 80%;
+    max-width: 588px;
+    margin: 0 auto;
+    margin-top: 15%;
+    text-align: center;
+
+    background: rgba(0,0,0, 0.5);
+    border-radius: 20px;
+  }
+   
+  /* Foto de Perfil */
+  #profile {
+    width: 112px;
+    height: 112px;
+    background: red;
+    border-radius: 50%;
+    margin: 0 auto;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+  }
+   
+  #imagem-maxwellcat {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; 
+  }
+   
+  @font-face {
+    font-family: "persona";
+    src: url(./assets/Persona\ 5\ Menu\ Font\ Prototype.ttf);
+  }
+  #texto-perfil {
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+    font-weight: 500;
+    margin: 12px auto;
+  }
+   
+  /* Botão Me Siga */
+  .me-siga a {
+    display: flex;
+    align-items: center;
+  justify-content: center;
+
+    background: black;
+    color: white;
+    text-decoration: none;
+   
+    width: 80%;
+    max-width: 300px;
+    height: 50px;
+    margin: 0 auto;
+
+   
+    border-radius: 8px;
+    font-size: 27px;
+    font-weight: 500;
+    font-family: "persona";
+  }
+   
+  .me-siga:hover {
+    transition: 0.5s ease;
+    transform: rotate(10deg) scale(1.1);
+    background: red;
+  }
+
+@media (min-width:768px){
+  .me-siga{
+    font-size:40px;
+  }
+  #container{
+    margin-top: 3%;
+  }
+}
